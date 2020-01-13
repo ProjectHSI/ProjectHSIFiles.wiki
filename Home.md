@@ -3,3 +3,4 @@
 
 * HSI Warp Core Revamped
 * /// HAMMER 🔨
+* READ EVERYTHING IN THIS LIST BEFORE CONTINUING!!!
